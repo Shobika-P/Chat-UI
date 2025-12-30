@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsUp | Messaging App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="h-screen w-screen overflow-hidden bg-gray-900 text-white">
+
+  <!-- Fullscreen Chat Container -->
+  <div class="flex h-full w-full">
+
+    <!-- Sidebar: Contacts -->
+    <div class="w-1/3 bg-gradient-to-b from-gray-800 via-gray-700 to-gray-600 flex flex-col text-white">
+      <!-- Header -->
+      <div class="px-6 py-4 flex flex-col">
+        <h2 class="text-2xl font-bold mb-2">WhatsUp</h2>
+        <input type="text" placeholder="Search contacts..." class="w-full px-3 py-2 rounded-full border border-white bg-white/20 text-white placeholder-white focus:outline-none focus:ring-2 focus:ring-white">
+      </div>
+
+      <!-- Contacts List: Full Height -->
+      <div class="flex-1 overflow-y-auto">
+        <ul>
+          <!-- Contact items -->
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">John Doe</p>
+              <p class="text-sm truncate w-36">Hey! Are you available?</p>
+            </div>
+            <span class="text-xs">10:15 AM</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Selvasobika</p>
+              <p class="text-sm truncate w-36">Meeting tomorrow?</p>
+            </div>
+            <span class="text-xs">9:30 AM</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/men/56.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Michael Lee</p>
+              <p class="text-sm truncate w-36">Sent the files you asked for.</p>
+            </div>
+            <span class="text-xs">Yesterday</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Alice Brown</p>
+              <p class="text-sm truncate w-36">Let's catch up later.</p>
+            </div>
+            <span class="text-xs">Yesterday</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/men/80.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">David Kim</p>
+              <p class="text-sm truncate w-36">Check this out!</p>
+            </div>
+            <span class="text-xs">2d ago</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/men/81.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Chris Evans</p>
+              <p class="text-sm truncate w-36">Ready for the meeting?</p>
+            </div>
+            <span class="text-xs">3d ago</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/women/50.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Emma Watson</p>
+              <p class="text-sm truncate w-36">Got the documents!</p>
+            </div>
+            <span class="text-xs">3d ago</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/men/82.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Robert Downey</p>
+              <p class="text-sm truncate w-36">Call me when free.</p>
+            </div>
+            <span class="text-xs">4d ago</span>
+          </li>
+          <li class="flex items-center px-4 py-3 cursor-pointer transition-all duration-300 ease-in-out transform hover:scale-105 hover:bg-gray-600/40">
+            <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-white">
+            <div class="flex-1">
+              <p class="font-semibold">Sophia Loren</p>
+              <p class="text-sm truncate w-36">Can you review the report?</p>
+            </div>
+            <span class="text-xs">5d ago</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Chat Messages -->
+    <div class="flex-1 flex flex-col bg-gradient-to-b from-gray-900 via-gray-800 to-gray-700">
+      <!-- Chat Header -->
+      <div class="px-6 py-4 flex items-center bg-gray-900 shadow-md">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="w-10 h-10 rounded-full mr-4 border-2 border-gray-500">
+        <div>
+          <p class="font-semibold">John Doe</p>
+          <p class="text-sm text-gray-400">Online</p>
+        </div>
+      </div>
+
+      <!-- Messages -->
+      <div class="flex-1 overflow-y-auto px-6 py-4 space-y-4">
+        <!-- Multiple chat messages -->
+        <div class="flex justify-start">
+          <div class="bg-gray-700 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-gray-100">Hey! Are you free to discuss the project?</p>
+            <span class="text-xs text-gray-400 block text-right mt-1">10:15 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-end">
+          <div class="bg-purple-600 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-white">Yes! I’m available now.</p>
+            <span class="text-xs text-purple-200 block text-right mt-1">10:17 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-start">
+          <div class="bg-gray-700 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-gray-100">Great! Let’s start the discussion.</p>
+            <span class="text-xs text-gray-400 block text-right mt-1">10:18 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-end">
+          <div class="bg-purple-600 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-white">Sure, I have some ideas to share.</p>
+            <span class="text-xs text-purple-200 block text-right mt-1">10:20 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-start">
+          <div class="bg-gray-700 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-gray-100">Perfect! I’ve already prepared some documents.</p>
+            <span class="text-xs text-gray-400 block text-right mt-1">10:22 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-end">
+          <div class="bg-purple-600 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-white">Awesome, let’s review them together.</p>
+            <span class="text-xs text-purple-200 block text-right mt-1">10:24 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-start">
+          <div class="bg-gray-700 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-gray-100">Sounds good! I’ll share the links here.</p>
+            <span class="text-xs text-gray-400 block text-right mt-1">10:25 AM</span>
+          </div>
+        </div>
+        <div class="flex justify-end">
+          <div class="bg-purple-600 p-3 rounded-xl shadow max-w-xs hover:shadow-lg transition duration-200">
+            <p class="text-white">Thanks! I got them. Let’s get started.</p>
+            <span class="text-xs text-purple-200 block text-right mt-1">10:27 AM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Input -->
+      <div class="px-6 py-4 border-t border-gray-700 flex items-center gap-4 bg-gray-900">
+        <input type="text" placeholder="Type a message" class="flex-1 border border-gray-600 rounded-full px-4 py-2 bg-gray-800 text-white focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <button class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-full transition duration-200">Send</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
